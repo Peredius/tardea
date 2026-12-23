@@ -553,7 +553,7 @@ export default function EventDetailPage({ initialEvent }: { initialEvent: any | 
                 <div>
                   <p className="font-medium">Fecha</p>
                   <p className="text-sm text-slate-400">
-                    {new Date(event.date).toLocaleDateString('es-ES')}
+                    {new Date(event.date).toLocaleDateString('es-ES', { timeZone: 'UTC' })}
                   </p>
                 </div>
               </div>
